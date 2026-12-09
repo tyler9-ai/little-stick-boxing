@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Little Stick Boxing</title>
+<meta name="description" content="Little Stick Boxing for iPhone, by Twigfield Games: support and privacy.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@500;600&display=swap">
+<style>
+  :root { --bg: #0b0d12; --fg: #f2f0ea; --muted: #b4bac6; --accent: #f2b632; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 500 17px/1.6 Barlow, system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: grid; place-items: center; text-align: center; padding: 24px 16px; }
+  .ropes { position: fixed; top: 0; left: 0; right: 0; height: 9px; background: linear-gradient(#e5484d 0 3px, #f2f0ea 3px 6px, #2f6fe4 6px 9px); }
+  img { width: 120px; height: 120px; border-radius: 27px; }
+  small { display: block; font-family: Anton, Impact, sans-serif; letter-spacing: 0.3em; color: var(--accent); margin-top: 18px; }
+  h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 48px;
+    letter-spacing: 0.02em; margin: 0 0 6px; line-height: 1.05; }
+  p { color: var(--muted); margin: 0 0 18px; max-width: 460px; }
+  a { color: var(--accent); font-weight: 600; }
+  .links { display: flex; gap: 22px; justify-content: center; }
+</style>
+</head>
+<body>
+<div class="ropes"></div>
+<div>
+  <img src="icon.png" alt="Little Stick Boxing icon">
+  <small>LITTLE STICK</small>
+  <h1>BOXING</h1>
+  <p>A boxing game for iPhone by Twigfield Games. Need help, found a bug, or want
+  your account deleted? Email us and we'll get back to you.</p>
+  <div class="links">
+    <a href="mailto:twigfieldgames@gmail.com">twigfieldgames@gmail.com</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+</div>
+</body>
+</html>
